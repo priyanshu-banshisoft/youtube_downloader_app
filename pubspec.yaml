@@ -1,0 +1,51 @@
+name: youtube_downloader_app
+description: A YouTube video downloader with SnapTube-style overlay functionality.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.4.0
+  riverpod: ^2.4.0
+  http: ^1.1.0
+  path_provider: ^2.1.1
+  permission_handler: ^12.0.1
+  shared_preferences: ^2.2.2
+  flutter_sharing_intent: ^2.0.4
+  flutter_svg: ^2.0.7
+  video_player: ^2.7.2
+  chewie: ^1.7.1
+  fluttertoast: ^8.2.4
+  url_launcher: ^6.2.1
+#  receive_sharing_intent: ^1.8.1
+  flutter_local_notifications: ^19.4.0
+  dio: ^5.4.0
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.8.1
+  uuid: ^4.3.3
+  # For file management
+  file_picker: ^10.3.1
+  open_file: ^3.3.2
+  # For database management
+  sqflite: ^2.3.0
+  sqflite_common_ffi: ^2.3.0+4
+  path: ^1.8.3
+  youtube_explode_dart: ^2.5.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.7
+  freezed: ^3.2.0
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/bin/

@@ -1,0 +1,3 @@
+# Backend API requirements
+flask==2.3.2
+yt-dlp==2023.7.6
